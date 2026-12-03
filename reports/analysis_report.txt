@@ -1,0 +1,46 @@
+PYTHON DATA ANALYSIS & REPORTING APPLICATION
+====================================================
+Generated on: 03-12-2026 18:38:57
+
+1. DATA CLEANING SUMMARY
+------------------------------
+Rows before cleaning : 41
+Rows after cleaning  : 40
+Missing values found : 6
+Duplicate rows removed: 1
+Rows removed         : 1
+
+2. DATA ANALYSIS
+------------------------------
+Total students       : 40
+Overall average      : 74.54
+Average attendance  : 85.08%
+
+Subject statistics:
+  Math:
+    Mean   : 73.38
+    Median : 75.0
+    Min    : 38.0
+    Max    : 97.0
+  Science:
+    Mean   : 75.42
+    Median : 77.0
+    Min    : 44.0
+    Max    : 97.0
+  English:
+    Mean   : 74.83
+    Median : 76.0
+    Min    : 46.0
+    Max    : 98.0
+
+Performance distribution:
+  Excellent: 21
+  Average: 19
+
+3. REST API INTEGRATION
+------------------------------
+Status  : Success
+Records : 10
+Details : Fetched data from https://jsonplaceholder.typicode.com/users
+
+Note: This is an educational analysis project, not an official academic assessment.
